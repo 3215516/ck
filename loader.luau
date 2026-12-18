@@ -1,4 +1,4 @@
-while game.PlaceId == 0 do task.wait() end
+while game.PlaceId == 0 do task.wait() end --AE
 local target = ({
 	[5104202731] = "https://vampauth.com/v1/loaders/e90a262b6d7618842c3a06f8096e58cb.lua",
 	[4637668954] = "https://vampauth.com/v1/loaders/6487cf9f2df03a580d06d204b0436fd2.lua",
